@@ -86,7 +86,7 @@
             android:id="@+id/tvWebsite"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="https://github.com/YOUR_GITHUB_USERNAME/ElectricityBillApp"
+            android:text="https://github.com/inso999999/ElectricityBillApp"
             android:textColor="#0000EE"
             android:autoLink="web"
             android:linksClickable="true"
